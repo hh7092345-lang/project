@@ -1,10 +1,12 @@
 
-# my project
+## Project Title
+- My Project
+
+## Project Description
 - my first project base on agile process
 
 
-
-## Authors
+## Team Members
 
 - [Komal Rajivade](https://github.com/komalrajivade/my-project)
 
@@ -13,11 +15,7 @@
 - [Himanshu](https://github.com/ashwinijadhav9371-sudo/my-project)
 
 
-## 🛠 Skills
+## 🛠 Tools and Technology
 - github
 - jira software
-
-
-## 🚀 About Me
-i am niraj kakade pursuing ty Bsc computer science degree from sarhad college arts commerce and science. 
 
